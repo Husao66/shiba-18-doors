@@ -1,0 +1,8 @@
+# 过程文件不进仓库：截图、临时探针页面、修复前的备份 HTML
+*.png
+*.jpg
+*.jpeg
+_t_*.html
+index_*.html
+*.zip
+*.txt
